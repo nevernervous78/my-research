@@ -60,14 +60,10 @@ Let’s look at a couple of examples.
 
 The first example is historically very important. It was the first astrophysical object where synchrotron light was conclusively identified. We are talking about the [Crab nebula](https://en.wikipedia.org/wiki/Crab_Nebula).
 
-<figure class="mx-auto text-center" style="max-width: 500px;">
-    <img src="https://en.wikipedia.org/wiki/File:Crab_Nebula.jpg"
-         class="img-fluid rounded z-depth-1"
-         alt="Crab Nebula">
-    <figcaption class="caption">
-        Composite image of the Crab Nebula, taken by NASA's Hubble Space Telescope. The blueish/whitish halo spanning the centre of the structure is synchrotron light. Image credit NASA, ESA, J. Hester and A. Loll (Arizona State University), <a href="https://en.wikipedia.org/wiki/File:Crab_Nebula.jpg">Wikimedia Commons</a>, CC BY-SA 4.0
-    </figcaption>
-</figure>
+<div class="mx-auto text-center" style="max-width: 500px;">
+    {% include figure.liquid path="assets/img/Crab_Nebula.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+</div>
+<div class="caption"> Composite image of the Crab Nebula, taken by NASA's Hubble Space Telescope. The blueish/whitish halo spanning the centre of the structure is synchrotron light. Image credit NASA, ESA, J. Hester and A. Loll (Arizona State University), <a href="https://en.wikipedia.org/wiki/File:Crab_Nebula.jpg">Wikimedia Commons</a>, CC BY-SA 4.0 </div>
 
 The Crab Nebula is a remnant of a supernova explosion, which happened when a star reached the end of its nuclear fuel and collapsed to become a neutron star, in the process ejecting large amount of gas in the surrounding regions.
 
